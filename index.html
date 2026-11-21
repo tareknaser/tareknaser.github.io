@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tarek Elsayed — Evals | Systems Engineer in Vancouver. Interests in AI evaluation, AI security, agent safety, benchmark integrity, and systems engineering with Rust. RustMizan, NeurIPS 2026.">
+    <meta name="theme-color" content="#ffffff">
+    <title>Tarek Elsayed · Evals | Systems Engineer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <!-- Profile: name, headline, photo, location, and contact links. -->
+      <header class="intro">
+        <div class="portrait-frame">
+          <img class="portrait" src="assets/tarek-elsayed.jpg" alt="Tarek Elsayed" width="800" height="1200" fetchpriority="high">
+        </div>
+        <div class="intro-copy">
+          <h1>Tarek Elsayed</h1>
+          <p class="role">Evals | Systems Engineer</p>
+          <p class="location">Vancouver, Canada</p>
+          <nav class="contact-links" aria-label="Contact and profiles">
+            <a href="https://scholar.google.com/citations?user=nU1NZeAAAAAJ">Google Scholar</a>
+            <a href="https://github.com/tareknaser">GitHub</a>
+            <a href="https://www.linkedin.com/in/tareknasser360/">LinkedIn</a>
+            <a href="mailto:tareknaser360@gmail.com">Email</a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="main">
+        <!-- Introduction and research interests. -->
+        <div class="about">
+          <p class="bio">I’m a software engineer at Amazon working on internal AI systems and workflows. Previously, I was a research intern at Microsoft Research. I hold an MSc in Computing Science from Simon Fraser University.</p>
+          <p>I’m interested in <strong>AI safety</strong>, particularly evaluation and security, and in systems engineering with Rust. My work examines benchmark integrity and contamination, and how to measure model capabilities on software and security tasks.</p>
+          <p class="training">I also participated in <a href="https://bluedot.org/courses/technical-ai-safety">BlueDot Impact’s Technical AI Safety cohort</a>.</p>
+          <p class="research-interests"><span class="interests-label">Research interests:</span> AI evaluation · AI security · agent safety · benchmark integrity · systems &amp; Rust</p>
+        </div>
+
+        <!-- Publications: duplicate the article below to add another paper. -->
+        <section aria-labelledby="publications-heading">
+          <h2 id="publications-heading">Publications</h2>
+          <article class="publication" aria-labelledby="rustmizan-title">
+            <h3 id="rustmizan-title">
+              <a href="https://openreview.net/forum?id=buiRmXBL93">RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities</a>
+            </h3>
+            <p class="authors">
+              <strong>Tarek Elsayed</strong>,
+              Shiping Yang,
+              Eunsong Koh,
+              Sanika Goyal,
+              Vincent Huang,
+              Paul Ngo,
+              Nathan Young,
+              Mohammad Omidvar Tehrani,
+              Alvyn Kang,
+              Arnell Kang,
+              Zeyu Chen,
+              Angélica Moreira,
+              Xuan Feng,
+              Angel X Chang,
+              Nick Sumner,
+              Steven Y. Ko
+            </p>
+            <p class="venue">
+              <strong>NeurIPS 2026 Main Conference</strong>
+            </p>
+            <p class="paper-description">A framework for evaluating LLM agents on real-world Rust vulnerabilities using compilable programs and paired code mutations to probe contamination and robustness.</p>
+            <nav class="paper-links" aria-label="RustMizan resources">
+              <a href="https://openreview.net/forum?id=buiRmXBL93">Paper</a>
+              <a href="https://github.com/sfu-rsl/rust-mizan">Code</a>
+              <a href="https://sfu-rsl.github.io/rust-mizan/">Project</a>
+            </nav>
+            <details class="citation">
+              <summary>BibTeX</summary>
+              <!-- Citation supplied from the paper's OpenReview record. -->
+              <pre><code>@inproceedings{elsayed2026rustmizan,
+  title     = {RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities},
+  author    = {Tarek Elsayed and Shiping Yang and Eunsong Koh and Sanika Goyal and Vincent Huang and Paul Ngo and Nathan Young and Mohammad Omidvar Tehrani and Alvyn Kang and Arnell Kang and Zeyu Chen and Ang{\'e}lica Moreira and Xuan Feng and Angel X Chang and Nick Sumner and Steven Y. Ko},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=buiRmXBL93}
+}</code></pre>
+            </details>
+          </article>
+        </section>
+
+        <!-- Experiences: duplicate an entry; use secondary-entry for less emphasis. -->
+        <section aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Selected experiences</h2>
+          <dl class="entries">
+            <div class="entry">
+              <dt>
+                Amazon
+                <span class="date">2026–present</span>
+              </dt>
+              <dd>
+                <span class="position">Software Development Engineer</span>
+                <p>safeguards against sensitive-data leakage and exfiltration in agentic AI systems</p>
+              </dd>
+            </div>
+
+            <div class="entry">
+              <dt>
+                Microsoft Research
+                <span class="date">2026</span>
+              </dt>
+              <dd>
+                <span class="position">Research Intern</span>
+                <p>Led <a href="https://github.com/sys-intelligence/sysedubench-public">SysEduBench</a>. I evaluated LLMs on systems knowledge and implementation tasks with Inspect AI.</p>
+              </dd>
+            </div>
+
+            <div class="entry">
+              <dt>
+                MLH with Meta
+                <span class="date">2024</span>
+              </dt>
+              <dd>
+                <span class="position">Software Engineering Fellow</span>
+                <p>Worked on <a href="https://github.com/rust-lang/rust-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3Atareknaser">rust-analyzer</a>’s code assists and editor configuration.</p>
+              </dd>
+            </div>
+
+            <div class="entry">
+              <dt>
+                Google Summer of Code
+                <span class="date">2022–24</span>
+              </dt>
+              <dd>
+                <span class="position">Contributor &amp; Mentor · mlpack</span>
+                <p>Implemented DDPG and TD3 agents and ML examples in <a href="https://github.com/mlpack/mlpack/pulls?q=is%3Apr+is%3Amerged+author%3Atareknaser">mlpack</a> (2022–23). Mentored contributors in 2024.</p>
+              </dd>
+            </div>
+
+            <div class="entry secondary-entry">
+              <dt>
+                Linux Foundation
+                <span class="date">2023–24</span>
+              </dt>
+              <dd>
+                <span class="position">Open Source · LFX Mentorship</span>
+                <p>Worked on <a href="https://github.com/hyperledger-solang/solang">Solang</a>, a compiler written in Rust for multiple targets.</p>
+              </dd>
+            </div>
+          </dl>
+        </section>
+      </main>
+      <footer>
+        <a href="mailto:tareknaser360@gmail.com">tareknaser360@gmail.com</a>
+        <span>Updated November 2026</span>
+      </footer>
+    </div>
+  </body>
+</html>
